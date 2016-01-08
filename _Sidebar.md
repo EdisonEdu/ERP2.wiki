@@ -1,5 +1,5 @@
 * [Anasayfa](/)
-* Amac(/amac)
+* [Amac](/amac)
 * Bitis Suresi
-* Proje Ekibi(/proje-ekibi)
+* [Proje Ekibi](/proje-ekibi)
 * Yarardaslar

@@ -1,5 +1,5 @@
-* Anasayfa
-* Amac
+* [Anasayfa](/)
+* Amac(/amac)
 * Bitis Suresi
-* Proje Ekibi
+* Proje Ekibi(/proje-ekibi)
 * Yarardaslar
